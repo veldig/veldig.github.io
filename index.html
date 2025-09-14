@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Martin Vizcaino — Personal Site</title>
+  <meta name="description" content="Martin Vizcaino — CS Student • Developer • Investor">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1>Martin Vizcaino</h1>
+      <p class="tagline">CS Student • Developer • Investor</p>
+    </div>
+  </header>
+
+  <nav class="site-menu" aria-label="Primary">
+    <button class="menu-item is-active" data-tab="home">Home</button>
+    <button class="menu-item" data-tab="about">About</button>
+    <button class="menu-item" data-tab="projects">Work</button>
+    <button class="menu-item" data-tab="hobbies">Hobbies</button>
+    <button class="menu-item" data-tab="contact">Contact</button>
+  </nav>
+
+  <main id="tabs">
+    <!-- HOME TAB -->
+    <section id="home" class="tab is-visible" role="tabpanel" aria-labelledby="tab-home">
+      <div class="content-grid">
+        <figure class="media">
+          <img src="images/welcomephoto.jpeg" alt="Portrait of Martin Vizcaino">
+          <figcaption>Welcome!</figcaption>
+        </figure>
+        <article class="text-block">
+          <h2>Hello there 👋</h2>
+          <p>
+            Hi, I’m Martin Vizcaíno, a Computer Science student at the University of Indianapolis.
+             I focus on backend development, AI/ML, and robotics, and I’ve worked on projects ranging 
+             from a cross-platform inventory app for Hoosier Racing Tire to a SCARA robotic arm with 
+             vision-based control. I also interned at SmartCorp, where I built recommendation algorithms 
+             and deep learning models to improve personalization. Recently, I’ve been building tools in 
+             market data analysis and automation, combining my interests in technology and finance.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT TAB -->
+    <section id="about" class="tab" role="tabpanel" aria-labelledby="tab-about">
+      <div class="content-grid">
+        <figure class="media">
+          <img src="images/welcomephoto.jpeg" alt="Working at a laptop">
+          <figcaption>What do you like?</figcaption>
+        </figure>
+        <article class="text-block">
+          <h2>About Me</h2>
+          <ul class="skills">
+            <li><strong>Languages:</strong> Python, JavaScript, C++, Java, SQL</li>
+            <li><strong>Web & Apps:</strong> HTML, CSS (Flexbox/Grid), vanilla JS, Flutter/Dart</li>
+            <li><strong>Tools:</strong> Git/GitHub, Linux, Docker, MATLAB/Simulink</li>
+          </ul>
+          <h3>Experience</h3>
+          <p><strong>IT Intern — Hoosier Racing Tire</strong> — Built an inventory app and data flows.</p>
+          <p><strong>Research/Projects — UIndy</strong> — Robotics (SCARA), ML experiments, dashboards.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS TAB (5 dynamic JS effects) -->
+    <section id="projects" class="tab" role="tabpanel" aria-labelledby="tab-projects">
+      <div class="content-grid">
+        <figure class="media">
+          <img src="images/makingvideos.jpeg" alt="Code and design">
+          <figcaption>Look at them!</figcaption>
+        </figure>
+        <article class="text-block">
+          <h2>Projects</h2>
+          <p>Below are five different JavaScript effects implemented with <strong>vanilla JS only</strong>.</p>
+
+          <!-- Effect #1: Accordion -->
+          <h3>1) Accordion</h3>
+          <div class="accordion">
+            <button class="acc-btn">Project A — Summary</button>
+            <div class="acc-panel">
+              <p>Details about Project A. Click headers to expand/collapse.</p>
+            </div>
+            <button class="acc-btn">Project B — Summary</button>
+            <div class="acc-panel">
+              <p>Details about Project B. Add screenshots and links.</p>
+            </div>
+          </div>
+
+          <!-- Effect #2: Modal (Lightbox) -->
+          <h3>2) Modal Lightbox</h3>
+          <button id="open-modal" class="btn">Open Demo Modal</button>
+          <div id="modal" class="modal" aria-hidden="true">
+            <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+              <button class="modal-close" aria-label="Close">×</button>
+              <h4 id="modal-title">Modal Title</h4>
+              <p>This modal opens with JS and focuses the dialog for accessibility.</p>
+            </div>
+          </div>
+
+          <!-- Effect #3: Carousel -->
+          <h3>3) Simple Carousel</h3>
+          <div class="carousel" aria-roledescription="carousel">
+            <button class="prev" aria-label="Previous slide">‹</button>
+
+            <div class="track">
+              <div class="page">
+                <img src="images/hiking.jpeg" alt="Hiking">
+                <img src="images/makingvideos.jpeg" alt="Making videos">
+                <img src="images/guittar.jpeg" alt="Guitar">
+              </div>
+              <div class="page">
+                <img src="images/welcomephoto.jpeg" alt="Portrait">
+                <img src="images/videogames.jpeg" alt="videogames">
+                <img src="images/soccer.jpeg" alt="soccer">
+              </div>
+            </div>
+
+            <button class="next" aria-label="Next slide">›</button>
+          </div>
+
+          <!-- Effect #4: Filter/Sort -->
+          <h3>4) Filter Cards (by tag)</h3>
+          <div class="filter-controls">
+            <button data-filter="all" class="chip is-selected">All</button>
+            <button data-filter="js" class="chip">JavaScript</button>
+            <button data-filter="ml" class="chip">ML</button>
+            <button data-filter="ui" class="chip">UI</button>
+          </div>
+          <div class="card-grid">
+            <div class="card" data-tags="js ui"><h4>Interactive Form</h4></div>
+            <div class="card" data-tags="ml"><h4>Spam Classifier</h4></div>
+            <div class="card" data-tags="ui"><h4>Design System</h4></div>
+            <div class="card" data-tags="js"><h4>Canvas Game</h4></div>
+          </div>
+
+          <!-- Effect #5: Scroll Reveal -->
+          <h3>5) Scroll Reveal</h3>
+          <p class="reveal">These elements fade &amp; slide in as they enter the viewport.</p>
+          <p class="reveal">Use for tasteful motion — not too much.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOBBIES TAB -->
+    <section id="hobbies" class="tab" role="tabpanel" aria-labelledby="tab-hobbies">
+      <div class="content-grid">
+        <figure class="media">
+          <img src="images/hiking.jpeg" alt="Hobby photo">
+          <figcaption>I want to learn how to create music!</figcaption>
+        </figure>
+        <article class="text-block">
+          <h2>Hobbies</h2>
+          <ul>
+            <li>Guitar — fingerstyle practice and short covers.</li>
+            <li>Making videos — campus challenges and micro-case studies.</li>
+            <li>Walking &amp; hiking — clearing my head on new trails.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT TAB -->
+    <section id="contact" class="tab" role="tabpanel" aria-labelledby="tab-contact">
+      <div class="content-grid">
+        <figure class="media">
+          <img src="images/welcomephoto.jpeg" alt="Say hello">
+          <figcaption>Any crazy ideas?, let me know!</figcaption>
+        </figure>
+        <article class="text-block">
+          <h2>Contact</h2>
+          <p class="muted">Tell me a bit about your project or idea. I usually reply within 24–48 hours.</p>
+        
+          <form class="contact-form" action="https://formsubmit.co/vizcainom@uindy.edu" method="POST" novalidate>
+            <!-- FormSubmit options -->
+            <input type="hidden" name="_subject" value="Portfolio Contact Form">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="text" name="_honey" style="display:none"> <!-- spam trap -->
+        
+            <div class="form-grid">
+              <label>
+                <span>Name</span>
+                <input class="control" type="text" name="name" placeholder="Your name" required>
+              </label>
+              <label>
+                <span>Email</span>
+                <input class="control" type="email" name="email" placeholder="you@example.com" required>
+              </label>
+            </div>
+        
+            <label>
+              <span>Message</span>
+              <textarea class="control" rows="5" name="message" placeholder="What would you like to build?" required></textarea>
+            </label>
+        
+            <div class="form-actions">
+              <button class="btn" type="submit">Send</button>
+              <a class="btn btn-ghost" href="mailto:vizcainom@uindy.edu">Email me directly</a>
+            </div>
+        
+            <p class="micro muted">No spam. Your info stays private.</p>
+          </form>
+        </article>
+        
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Martin Vizcaino</small>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
